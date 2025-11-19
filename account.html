@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Личный кабинет | Моя семья – мой космос</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="theme-dark">
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index-light.html" class="logo">
+          <div class="logo__mark">∞</div>
+          <div class="logo__text">
+            <span class="logo__title">Моя семья — мой космос</span>
+          </div>
+        </a>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <!-- В ТЗ: ссылки Регистрации нет, есть выход -->
+            <li><a class="nav__link" href="index-light.html">Главная</a></li>
+            <li><a class="nav__link" href="schedule.html">Расписание</a></li>
+            <li><a class="nav__link" href="competition.html">Конкурс</a></li>
+          </ul>
+          <a href="#" class="btn btn--outline">Выйти</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <header class="page-header">
+        <h1 class="page-title">Личный кабинет</h1>
+        <p class="page-subtitle">
+          Запишитесь на конкурс, указав дату, время и количество участников.
+        </p>
+      </header>
+
+      <section class="section">
+        <div class="account-card">
+          <form class="form" action="#" method="post">
+            <!-- Конкурс -->
+            <div class="form__field">
+              <label class="form__label" for="acc-competition"
+                >Конкурс *</label
+              >
+              <select
+                class="form__select"
+                id="acc-competition"
+                name="competition"
+                required
+              >
+                <option value="">Выберите конкурс...</option>
+                <!-- Названия возьми из competitions.txt -->
+                <option value="photo">Семейное космо-фото</option>
+                <option value="robots">Роботы-друзья</option>
+                <option value="food">Космическая кулинария</option>
+                <option value="quest">Семейный космо-квест</option>
+                <option value="vocal">Звёздный вокал</option>
+              </select>
+            </div>
+
+            <!-- Дата (доступна только 8 июля 2024) -->
+            <div class="form__field">
+              <label class="form__label" for="acc-date"
+                >Дата проведения *</label
+              >
+              <input
+                class="form__input"
+                type="date"
+                id="acc-date"
+                name="date"
+                value="2024-07-08"
+                min="2024-07-08"
+                max="2024-07-08"
+                required
+              />
+              <small class="section__subtitle" style="margin: 4px 0 0; font-size: 0.75rem;">
+                Доступна только дата 8 июля 2024 г.
+              </small>
+            </div>
+
+            <!-- Время 9–21 -->
+            <div class="form__field">
+              <label class="form__label" for="acc-time">Время *</label>
+              <input
+                class="form__input"
+                type="time"
+                id="acc-time"
+                name="time"
+                min="09:00"
+                max="21:00"
+                required
+              />
+            </div>
+
+            <!-- Количество человек -->
+            <div class="form__field">
+              <label class="form__label" for="acc-count"
+                >Количество участников *</label
+              >
+              <input
+                class="form__input"
+                type="number"
+                id="acc-count"
+                name="participants"
+                min="1"
+                max="10"
+                required
+              />
+            </div>
+
+            <button class="btn btn--primary" type="submit">
+              Записаться на конкурс
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__contacts">
+          <div>
+            Телефон:
+            <a href="tel:+74842234567">+7 (4842) 23-45-67</a>
+          </div>
+          <div>
+            E-mail:
+            <a href="mailto:family@cosmos.ru">family@cosmos.ru</a>
+          </div>
+        </div>
+        <nav class="footer__nav">
+          <a href="index-light.html">Главная</a>
+          <a href="schedule.html">Расписание</a>
+          <a href="404.html">Страница не найдена</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

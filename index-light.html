@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Моя семья – мой космос | Главная (светлая)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="theme-light">
+    <!-- Шапка -->
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index-light.html" class="logo">
+          <div class="logo__mark">∞</div>
+          <div class="logo__text">
+            <span class="logo__title">Моя семья — мой космос</span>
+            <span class="logo__subtitle">семейный фестиваль конкурсов</span>
+          </div>
+        </a>
+
+        <button class="header__burger" aria-label="Открыть меню">
+          <span class="header__burger-line"></span>
+        </button>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <li>
+              <a class="nav__link" href="registration.html">Регистрация</a>
+            </li>
+            <li><a class="nav__link" href="#auth">Авторизация</a></li>
+            <li><a class="nav__link" href="account.html">Личный кабинет</a></li>
+            <li><a class="nav__link" href="#about">О нас</a></li>
+            <li><a class="nav__link" href="#competitions">Конкурсы</a></li>
+            <li><a class="nav__link" href="#search">Поиск</a></li>
+            <li><a class="nav__link" href="#contacts">Контакты</a></li>
+          </ul>
+
+          <!-- Переключение тем -->
+          <a href="index-dark.html" class="theme-toggle">
+            <span>Тёмная тема</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero + слайдер популярных конкурсов -->
+    <main>
+      <section class="hero">
+        <div class="container hero__inner">
+          <div>
+            <h1 class="hero__title">
+              Моя семья — <span class="hero__accent">мой космос</span>
+            </h1>
+            <p class="hero__text">
+              Семейный фестиваль конкурсов, где каждый участник — звезда, а ваши
+              истории — созвездия. Присоединяйтесь к творческим и спортивным
+              состязаниям для всей семьи.
+            </p>
+            <div class="hero__cta">
+              <a href="registration.html" class="btn btn--primary"
+                >Зарегистрироваться</a
+              >
+              <a href="#competitions" class="btn btn--outline"
+                >Смотреть конкурсы</a
+              >
+            </div>
+          </div>
+
+          <aside class="slider" aria-label="Популярные конкурсы">
+            <div class="slider__image-wrap">
+              <img
+                src="pht/slider-1.png"
+                alt="Популярный конкурс"
+                loading="lazy"
+              />
+              <span class="slider__badge">Топ конкурс</span>
+            </div>
+            <div class="slider__content">
+              <div class="slider__title">Космическая фотосъёмка семьи</div>
+              <p class="slider__description">
+                Создайте семейный портрет в космической стилистике и поделитесь
+                своей галактикой эмоций.
+              </p>
+              <div class="slider__meta">
+                <div class="slider__rating">
+                  <div class="rating-stars" aria-hidden="true">
+                    <svg viewBox="0 0 20 20">
+                      <polygon
+                        points="10,1 12.5,7 19,7 13.5,11 15.5,18 10,14 4.5,18 6.5,11 1,7 7.5,7"
+                      />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <polygon
+                        points="10,1 12.5,7 19,7 13.5,11 15.5,18 10,14 4.5,18 6.5,11 1,7 7.5,7"
+                      />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <polygon
+                        points="10,1 12.5,7 19,7 13.5,11 15.5,18 10,14 4.5,18 6.5,11 1,7 7.5,7"
+                      />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <polygon
+                        points="10,1 12.5,7 19,7 13.5,11 15.5,18 10,14 4.5,18 6.5,11 1,7 7.5,7"
+                      />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <polygon
+                        points="10,1 12.5,7 19,7 13.5,11 15.5,18 10,14 4.5,18 6.5,11 1,7 7.5,7"
+                      />
+                    </svg>
+                  </div>
+                  <span>4.8</span>
+                </div>
+                <span>132 заявки</span>
+              </div>
+              <div class="slider__controls">
+                <div class="slider__arrows">
+                  <button class="slider__arrow" aria-label="Предыдущий слайд">
+                    ‹
+                  </button>
+                  <button class="slider__arrow" aria-label="Следующий слайд">
+                    ›
+                  </button>
+                </div>
+                <div class="slider__dots" aria-hidden="true">
+                  <div class="slider__dot slider__dot--active"></div>
+                  <div class="slider__dot"></div>
+                  <div class="slider__dot"></div>
+                </div>
+                <a href="competition.html" class="btn btn--primary"
+                  >Подробнее</a
+                >
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Авторизация -->
+      <section id="auth" class="section">
+        <div class="container">
+          <div class="auth-card">
+            <header class="auth-card__header">
+              <h2 class="auth-card__title">Вход в личный кабинет</h2>
+              <p class="section__subtitle">
+                Введите e-mail и пароль, чтобы продолжить регистрацию семьи и
+                управление конкурсами.
+              </p>
+            </header>
+
+            <form class="form" action="#" method="post">
+              <div class="form__field">
+                <label class="form__label" for="login-email">E-mail</label>
+                <input
+                  class="form__input"
+                  type="email"
+                  id="login-email"
+                  name="email"
+                  placeholder="family@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form__field">
+                <label class="form__label" for="login-password">Пароль</label>
+                <input
+                  class="form__input"
+                  type="password"
+                  id="login-password"
+                  name="password"
+                  placeholder="Введите пароль"
+                  required
+                />
+              </div>
+
+              <div class="form__row form__row--wrap">
+                <button class="btn btn--primary" type="submit">Войти</button>
+                <a href="#" class="btn btn--outline">Забыли пароль?</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- О нас -->
+      <section id="about" class="section">
+        <div class="container about">
+          <div>
+            <h2 class="section__title">О нас</h2>
+            <p class="section__subtitle">
+              Наша компания начинается с простой, но прекрасной идеи: каждая
+              семья — это уникальная вселенная, полная ярких личностей и
+              незабываемых моментов. Мы верим, что совместные победы, творческое
+              вдохновение и дух легкого соперничества скрепляют эти миры,
+              превращая их в сияющие созвездия, которые видны издалека.
+            </p>
+          </div>
+          <div class="about__image-wrap">
+            <img
+              src="pht/about-family.png"
+              alt="Семья на космическом фестивале"
+            />
+            <span class="about__tag">#моясемьямойкосмос</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Приветствие с видео -->
+      <section class="section">
+        <div class="container">
+          <div class="video-card">
+            <h2 class="section__title">Приветствие от организаторов</h2>
+            <p class="section__subtitle">
+              Посмотрите обращение команды фестиваля, чтобы узнать, что ждёт вас
+              на мероприятии.
+            </p>
+            <video controls src="media/video/hello.mp4"></video>
+          </div>
+        </div>
+      </section>
+
+      <!-- Конкурсы -->
+      <section id="competitions" class="section">
+        <div class="container">
+          <h2 class="section__title">Конкурсы фестиваля</h2>
+          <p class="section__subtitle">
+            Названия конкурсов возьмите из файла
+            <strong>media/text/competitions.txt</strong>. Ниже — пример
+            заполнения 5 карточек.
+          </p>
+
+          <div class="competitions-grid">
+            <article class="competition-card">
+              <div class="competition-card__image">
+                <img src="pht/contest-1.png" alt="Семейное космо-фото" />
+              </div>
+              <div class="competition-card__body">
+                <h3 class="competition-card__title">Семейное космо-фото</h3>
+                <p class="competition-card__description">
+                  Фотосессия в космических образах для всех членов семьи.
+                </p>
+                <div class="competition-card__meta">
+                  <span>Записано: 56 семей</span>
+                  <span>4.7 ★</span>
+                </div>
+                <a
+                  href="registration.html"
+                  class="btn btn--primary"
+                  style="margin-top: 8px"
+                  >Записаться</a
+                >
+              </div>
+            </article>
+
+            <article class="competition-card">
+              <div class="competition-card__image">
+                <img src="pht/contest-2.png" alt="Роботы-друзья" />
+              </div>
+              <div class="competition-card__body">
+                <h3 class="competition-card__title">Роботы-друзья</h3>
+                <p class="competition-card__description">
+                  Создание семейного робота-помощника из подручных материалов.
+                </p>
+                <div class="competition-card__meta">
+                  <span>Записано: 34 семьи</span>
+                  <span>4.5 ★</span>
+                </div>
+                <a
+                  href="registration.html"
+                  class="btn btn--primary"
+                  style="margin-top: 8px"
+                  >Записаться</a
+                >
+              </div>
+            </article>
+
+            <article class="competition-card">
+              <div class="competition-card__image">
+                <img src="pht/contest-3.png" alt="Космическая кулинария" />
+              </div>
+              <div class="competition-card__body">
+                <h3 class="competition-card__title">Космическая кулинария</h3>
+                <p class="competition-card__description">
+                  Приготовление блюда, достойного астронавтов.
+                </p>
+                <div class="competition-card__meta">
+                  <span>Записано: 21 семья</span>
+                  <span>4.9 ★</span>
+                </div>
+                <a
+                  href="registration.html"
+                  class="btn btn--primary"
+                  style="margin-top: 8px"
+                  >Записаться</a
+                >
+              </div>
+            </article>
+
+            <article class="competition-card">
+              <div class="competition-card__image">
+                <img src="pht/contest-4.png" alt="Семейный космо-квест" />
+              </div>
+              <div class="competition-card__body">
+                <h3 class="competition-card__title">Семейный космо-квест</h3>
+                <p class="competition-card__description">
+                  Интерактивный квест по станциям вселенной.
+                </p>
+                <div class="competition-card__meta">
+                  <span>Записано: 40 семей</span>
+                  <span>4.6 ★</span>
+                </div>
+                <a
+                  href="registration.html"
+                  class="btn btn--primary"
+                  style="margin-top: 8px"
+                  >Записаться</a
+                >
+              </div>
+            </article>
+
+            <article class="competition-card">
+              <div class="competition-card__image">
+                <img src="pht/contest-5.png" alt="Звёздный вокал" />
+              </div>
+              <div class="competition-card__body">
+                <h3 class="competition-card__title">Звёздный вокал</h3>
+                <p class="competition-card__description">
+                  Музыкальный конкурс семейных вокальных номеров.
+                </p>
+                <div class="competition-card__meta">
+                  <span>Записано: 18 семей</span>
+                  <span>4.4 ★</span>
+                </div>
+                <a
+                  href="registration.html"
+                  class="btn btn--primary"
+                  style="margin-top: 8px"
+                  >Записаться</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Поиск -->
+      <section id="search" class="section">
+        <div class="container">
+          <h2 class="section__title">Поиск конкурсов</h2>
+          <p class="section__subtitle">
+            Быстрый поиск по названию или описанию конкурсов.
+          </p>
+
+          <form class="search-bar" action="#" method="get">
+            <input
+              class="search-bar__input"
+              type="search"
+              name="q"
+              placeholder="Например: космическая фотосессия, робот, вокал..."
+            />
+            <button class="btn btn--primary" type="submit">Поиск</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Отзывы -->
+      <section class="section">
+        <div class="container">
+          <h2 class="section__title">Отзывы участников</h2>
+          <p class="section__subtitle">
+            Все семьи отмечают тёплую атмосферу, отличную организацию и
+            интересные творческие и космические задания, благодаря которым
+            участие в фестивале становится ярким и объединяющим семейным
+            опытом..
+          </p>
+
+          <div class="feedback-strip">
+            <article class="feedback-card feedback-card--active">
+              <div class="feedback-card__author">
+                <img
+                  src="pht/revi.png"
+                  alt="Фото автора отзыва"
+                  class="feedback-card__avatar"
+                />
+                <div>
+                  <div>Семья Петровых</div>
+                  <div
+                    class="section__subtitle"
+                    style="margin: 0; font-size: 0.7rem"
+                  >
+                    12.05.2024
+                  </div>
+                </div>
+              </div>
+              <p class="feedback-card__text">
+                «Редко бывает, что мероприятие одинаково нравится и детям, и
+                взрослым. Космический квест завёл всех: мы смеялись, спорили,
+                искали подсказки и чувствовали себя настоящей командой.
+                Обязательно придём снова на следующий фестиваль!»
+              </p>
+              <a href="competition.html" class="btn btn--outline"
+                >Перейти к конкурсу</a
+              >
+            </article>
+
+            <article class="feedback-card">
+              <div class="feedback-card__author">
+                <img
+                  src="pht/revi.png"
+                  alt="Фото автора отзыва"
+                  class="feedback-card__avatar"
+                />
+                <div>
+                  <div>Семья Смирновых</div>
+                  <div
+                    class="section__subtitle"
+                    style="margin: 0; font-size: 0.7rem"
+                  >
+                    10.05.2024
+                  </div>
+                </div>
+              </div>
+              <p class="feedback-card__text">
+                «Организация впечатлила – всё продумано до мелочей. На площадке
+                было комфортно, волонтёры помогали каждому участнику, задания
+                интересные и понятные. Ребёнок до сих пор вспоминает
+                робототехнический конкурс!»
+              </p>
+              <a href="competition.html" class="btn btn--outline"
+                >Перейти к конкурсу</a
+              >
+            </article>
+
+            <article class="feedback-card">
+              <div class="feedback-card__author">
+                <img
+                  src="pht/revi.png"
+                  alt="Фото автора отзыва"
+                  class="feedback-card__avatar"
+                />
+                <div>
+                  <div>Семья Ивановых</div>
+                  <div
+                    class="section__subtitle"
+                    style="margin: 0; font-size: 0.7rem"
+                  >
+                    08.05.2024
+                  </div>
+                </div>
+              </div>
+              <p class="feedback-card__text">
+                «Мы не ожидали, что участие в конкурсе окажется таким тёплым
+                семейным приключением. Дети были в полном восторге от
+                космических заданий, а мы рады, что провели это время вместе.
+                Атмосфера праздника ощущалась буквально в каждой детали!»
+              </p>
+              <a href="competition.html" class="btn btn--outline"
+                >Перейти к конкурсу</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Подписка -->
+      <section class="section">
+        <div class="container">
+          <div class="subscribe">
+            <h2 class="subscribe__title">Подписка на новости</h2>
+            <p class="subscribe__subtitle">
+              Форма сверстана по предоставленному макету (form.png).
+            </p>
+
+            <form class="form" action="#" method="post">
+              <div class="subscribe__row">
+                <input
+                  class="form__input"
+                  type="email"
+                  name="subscribe-email"
+                  placeholder="Введите ваш e-mail"
+                  required
+                />
+                <button class="btn btn--primary" type="submit">
+                  Подписаться
+                </button>
+              </div>
+
+              <label class="form__checkbox subscribe__checkbox">
+                <input type="checkbox" required />
+                <span>
+                  Я даю согласие на обработку персональных данных и получение
+                  информационных сообщений.
+                </span>
+              </label>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer id="contacts" class="footer">
+      <div class="container footer__inner">
+        <div class="footer__contacts">
+          <div>
+            Телефон:
+            <a href="tel:+74842234567">+7 (4842) 23-45-67</a>
+          </div>
+          <div>
+            E-mail:
+            <a href="mailto:family@cosmos.ru">family@cosmos.ru</a>
+          </div>
+        </div>
+        <nav class="footer__nav">
+          <a href="index-dark.html">Главная-темная</a>
+          <a href="registration.html">Регистрация</a>
+          <a href="competition.html">Конкурс</a>
+          <a href="account.html">Личный кабинет</a>
+          <a href="404.html">Страница не найдена</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

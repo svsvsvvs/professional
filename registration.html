@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Регистрация | Моя семья – мой космос</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="theme-dark">
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index-light.html" class="logo">
+          <div class="logo__mark">∞</div>
+          <div class="logo__text">
+            <span class="logo__title">Моя семья — мой космос</span>
+          </div>
+        </a>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <!-- В ТЗ здесь есть ссылка Регистрация -->
+            <li><a class="nav__link" href="index-light.html">Главная</a></li>
+            <li><a class="nav__link" href="schedule.html">Расписание</a></li>
+            <li><a class="nav__link" href="competition.html">Конкурс</a></li>
+          </ul>
+          <a href="index-light.html" class="theme-toggle">
+            Светлая тема
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <header class="page-header">
+        <h1 class="page-title">Регистрация на сайте</h1>
+        <p class="page-subtitle">
+          Заполните форму, чтобы создать семейный аккаунт и принять участие в
+          конкурсах.
+        </p>
+      </header>
+
+      <section class="section">
+        <form class="form" action="#" method="post">
+          <div class="form__row">
+            <div class="form__field">
+              <label class="form__label" for="reg-email">E-mail *</label>
+              <input
+                class="form__input"
+                type="email"
+                id="reg-email"
+                name="email"
+                required
+              />
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="reg-age">Возраст *</label>
+              <!-- 1 способ -->
+              <input
+                class="form__input"
+                type="number"
+                id="reg-age"
+                name="age"
+                min="1"
+                max="120"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="form__field">
+              <label class="form__label" for="reg-name">Имя *</label>
+              <input
+                class="form__input"
+                type="text"
+                id="reg-name"
+                name="first_name"
+                required
+              />
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="reg-lastname">Фамилия *</label>
+              <input
+                class="form__input"
+                type="text"
+                id="reg-lastname"
+                name="last_name"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form__row">
+            <!-- 2 способ указания возраста -->
+            <div class="form__field">
+              <label class="form__label" for="reg-age-range"
+                >Возраст (диапазон) *</label
+              >
+              <select
+                class="form__select"
+                id="reg-age-range"
+                name="age_range"
+                required
+              >
+                <option value="">Выберите...</option>
+                <option value="18-25">18–25</option>
+                <option value="26-35">26–35</option>
+                <option value="36-45">36–45</option>
+                <option value="46+">46+</option>
+              </select>
+            </div>
+
+            <div class="form__field">
+              <span class="form__label">Пол *</span>
+              <div class="form__row">
+                <label class="form__checkbox">
+                  <input type="radio" name="gender" value="male" required />
+                  <span>Мужской</span>
+                </label>
+                <label class="form__checkbox">
+                  <input type="radio" name="gender" value="female" required />
+                  <span>Женский</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="form__field">
+              <label class="form__label" for="reg-password">Пароль *</label>
+              <input
+                class="form__input"
+                type="password"
+                id="reg-password"
+                name="password"
+                required
+              />
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="reg-password2"
+                >Повтор пароля *</label
+              >
+              <input
+                class="form__input"
+                type="password"
+                id="reg-password2"
+                name="password_confirm"
+                required
+              />
+            </div>
+          </div>
+
+          <!-- Загрузка семейной фотографии -->
+          <div class="form__field">
+            <label class="form__label" for="reg-photo"
+              >Семейная фотография *</label
+            >
+            <div class="upload-area">
+              <p>Перетащите файл сюда или выберите на устройстве.</p>
+              <input type="file" id="reg-photo" name="family_photo" required />
+            </div>
+          </div>
+
+          <!-- Согласие -->
+          <label class="form__checkbox">
+            <input type="checkbox" name="agree" required />
+            <span>
+              Я подтверждаю согласие на обработку персональных данных в
+              соответствии с политикой конфиденциальности.
+            </span>
+          </label>
+
+          <!-- Группы полей для членов семьи (добавление/удаление визуально) -->
+          <h2 class="section__title" style="font-size: 1.3rem; margin-top: 32px;">
+            Члены семьи
+          </h2>
+
+          <div class="family-group">
+            <div class="family-group__header">
+              <span>Участник семьи 1</span>
+              <button type="button" class="btn btn--outline">
+                Удалить
+              </button>
+            </div>
+            <div class="form__row">
+              <div class="form__field">
+                <label class="form__label">Фамилия</label>
+                <input class="form__input" type="text" />
+              </div>
+              <div class="form__field">
+                <label class="form__label">Имя</label>
+                <input class="form__input" type="text" />
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__field">
+                <label class="form__label">Возраст</label>
+                <input class="form__input" type="number" min="1" max="120" />
+              </div>
+              <div class="form__field">
+                <label class="form__label">Пол</label>
+                <select class="form__select">
+                  <option value="">Выберите...</option>
+                  <option value="male">Мужской</option>
+                  <option value="female">Женский</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Визуальная кнопка добавления нового блока (реализацию JS не требовали) -->
+          <button type="button" class="btn btn--outline" style="margin-top: 12px;">
+            Добавить участника семьи
+          </button>
+
+          <!-- Сообщения об успехе/ошибке (демонстрация) -->
+          <div class="form__message form__message--success">
+            Пример сообщения: регистрация прошла успешно.
+          </div>
+          <div class="form__message form__message--error">
+            Пример сообщения: заполните все обязательные поля корректно.
+          </div>
+
+          <button class="btn btn--primary" type="submit" style="margin-top: 16px;">
+            Зарегистрироваться
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__contacts">
+          <div>
+            Телефон:
+            <a href="tel:+74842234567">+7 (4842) 23-45-67</a>
+          </div>
+          <div>
+            E-mail:
+            <a href="mailto:family@cosmos.ru">family@cosmos.ru</a>
+          </div>
+        </div>
+        <nav class="footer__nav">
+          <a href="index-light.html">Главная</a>
+          <a href="competition.html">Конкурс</a>
+          <a href="404.html">Страница не найдена</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

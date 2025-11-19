@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Расписание конкурсов | Моя семья – мой космос</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="theme-dark">
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index-light.html" class="logo">
+          <div class="logo__mark">∞</div>
+          <div class="logo__text">
+            <span class="logo__title">Моя семья — мой космос</span>
+          </div>
+        </a>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="index-light.html">Главная</a></li>
+            <li><a class="nav__link" href="registration.html">Регистрация</a></li>
+            <li><a class="nav__link" href="account.html">Личный кабинет</a></li>
+          </ul>
+          <a href="index-light.html" class="theme-toggle">
+            Светлая тема
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <header class="page-header">
+        <h1 class="page-title">Расписание конкурсов</h1>
+        <p class="page-subtitle">
+          В столбцах — временные слоты с 9:00 до 21:00, в строках — конкурсы.
+          Цифры обозначают количество свободных мест.
+        </p>
+      </header>
+
+      <section class="section">
+        <div class="schedule-table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Конкурс</th>
+                <!-- Временные слоты 9–21 -->
+                <th>9–10</th>
+                <th>10–11</th>
+                <th>11–12</th>
+                <th>12–13</th>
+                <th>13–14</th>
+                <th>14–15</th>
+                <th>15–16</th>
+                <th>16–17</th>
+                <th>17–18</th>
+                <th>18–19</th>
+                <th>19–20</th>
+                <th>20–21</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Названия конкурсов возьми из competitions.txt.
+                   Здесь примеры; при сдаче подставь реальные названия. -->
+              <tr>
+                <th>Семейное космо-фото</th>
+                <td class="slot--free">5</td>
+                <td class="slot--few">2</td>
+                <td class="slot--full">0</td>
+                <td>4</td>
+                <td class="slot--full">0</td>
+                <td>3</td>
+                <td class="slot--free">6</td>
+                <td>1</td>
+                <td class="slot--full">0</td>
+                <td>2</td>
+                <td>3</td>
+                <td class="slot--full">0</td>
+              </tr>
+              <tr>
+                <th>Роботы-друзья</th>
+                <td>3</td>
+                <td class="slot--full">0</td>
+                <td>4</td>
+                <td>2</td>
+                <td class="slot--few">1</td>
+                <td class="slot--full">0</td>
+                <td>3</td>
+                <td>3</td>
+                <td class="slot--full">0</td>
+                <td>2</td>
+                <td class="slot--few">1</td>
+                <td class="slot--full">0</td>
+              </tr>
+              <tr>
+                <th>Космическая кулинария</th>
+                <td class="slot--full">0</td>
+                <td>4</td>
+                <td>3</td>
+                <td class="slot--free">8</td>
+                <td>2</td>
+                <td class="slot--full">0</td>
+                <td class="slot--few">1</td>
+                <td>3</td>
+                <td>4</td>
+                <td class="slot--full">0</td>
+                <td>1</td>
+                <td>2</td>
+              </tr>
+              <tr>
+                <th>Семейный космо-квест</th>
+                <td>4</td>
+                <td>3</td>
+                <td class="slot--full">0</td>
+                <td>2</td>
+                <td>2</td>
+                <td>3</td>
+                <td class="slot--full">0</td>
+                <td>4</td>
+                <td>2</td>
+                <td class="slot--full">0</td>
+                <td>1</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <th>Звёздный вокал</th>
+                <td>1</td>
+                <td>2</td>
+                <td class="slot--few">1</td>
+                <td class="slot--full">0</td>
+                <td>3</td>
+                <td>2</td>
+                <td>2</td>
+                <td class="slot--full">0</td>
+                <td>4</td>
+                <td>3</td>
+                <td class="slot--full">0</td>
+                <td>1</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__contacts">
+          <div>
+            Телефон:
+            <a href="tel:+74842234567">+7 (4842) 23-45-67</a>
+          </div>
+          <div>
+            E-mail:
+            <a href="mailto:family@cosmos.ru">family@cosmos.ru</a>
+          </div>
+        </div>
+        <nav class="footer__nav">
+          <a href="index-light.html">Главная</a>
+          <a href="registration.html">Регистрация</a>
+          <a href="404.html">Страница не найдена</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
